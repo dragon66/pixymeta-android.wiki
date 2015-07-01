@@ -1,5 +1,5 @@
-Welcome to the pixymeta-android wiki!
-
+* Here I am going to show some an examples on how to use "pixymeta-android" library:
+Note: the examples will not work out of the box with Android application.  They just demonstrate how the library can be used generally.
 
 		public class TestPixyMetaAndroid {
 			// Obtain a logger instance

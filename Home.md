@@ -1,5 +1,4 @@
 Here I am going to show some an examples on how to use "pixymeta-android" library:
-**Note:** the examples will not work out of the box with Android application.  They are here just to demonstrate how the library can be used generally. Check out the repository MyAndroidApp for a working example.
 
 		public class TestPixyMetaAndroid {
 			// Obtain a logger instance
@@ -164,3 +163,6 @@ Here I am going to show some an examples on how to use "pixymeta-android" librar
 				return exif;
 			}
 		}
+
+
+**Note:** the examples will not work out of the box with Android application.  They are here just to demonstrate how the library can be used generally. Check out the repository MyAndroidApp for a working example.

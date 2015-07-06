@@ -27,6 +27,7 @@ Here I am going to show some an examples on how to use "pixymeta-android" librar
 					fin = new FileInputStream("images/1.jpg");
 					fout = new FileOutputStream("1-xmp-inserted.jpg");
 					if(!xmp.hasExtendedXmp())
+                            // Metadata.insertXMP(fin, fout, xmp);
 						Metadata.insertXMP(fin, fout, XMLUtils.serializeToString(xmpDoc.getDocumentElement(), "UTF-8"));
 					else {
 						Document extendedXmpDoc = xmp.getExtendedXmpDocument();

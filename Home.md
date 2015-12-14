@@ -1,4 +1,4 @@
-Here I am going to show some an examples on how to use "pixymeta-android" library:
+Here I am going to show some examples on how to use "pixymeta-android" library:
 
 		public class TestPixyMetaAndroid {
 			// Obtain a logger instance
